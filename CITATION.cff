@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+type: software
+title: "cropBackground"
+version: "1.0"
+date-released: 2026-03-28
+authors:
+  - family-names: "Gómez-Sánchez"
+    given-names: "Adrián"
+repository-code: "https://github.com/LovelaceSquare/crop-background"
+url: "https://lovelacesquare.org/the-square/codes/cropbackground"
+license: MIT
+keywords:
+  - chemometrics
+  - matlab
+  - preprocessing
+  - background-cropping
+  - hyperspectral-image
+  - spatial-masking
+  - intensity-thresholding
+  - pixel-selection
